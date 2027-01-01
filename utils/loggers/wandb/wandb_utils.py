@@ -81,9 +81,8 @@ class WandbLogger:
 
     def setup_training(self, opt):
         """Setup the necessary processes for training YOLO models: - Attempt to download model checkpoint and dataset
-        artifacts if opt.resume stats with WANDB_ARTIFACT_PREFIX - Update data_dict, to contain info of previous
-        run if resumed and the paths of dataset artifact if downloaded - Setup log_dict,
-        initialize bbox_interval.
+        artifacts if opt.resume stats with WANDB_ARTIFACT_PREFIX - Update data_dict, to contain info of previous run if
+        resumed and the paths of dataset artifact if downloaded - Setup log_dict, initialize bbox_interval.
 
         Args:
             opt (namespace): commandline arguments for this run
@@ -146,7 +145,6 @@ class WandbLogger:
 
     def val_one_image(self, pred, predn, path, names, im):
         """Evaluates model prediction for a single image, returning metrics and visualizations."""
-        pass
 
     def log(self, log_dict):
         """Save the metrics to the logging dictionary.
